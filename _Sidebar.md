@@ -7,7 +7,7 @@
 
 [**<img align="left" src="https://www.flaticon.com/svg/static/icons/svg/2052/2052700.svg" height="18" vspace="2" hspace="2">Atomic Cookbook**](Atomic-Cookbook)
 
-<a href="https://github.com/joorjoor/AtomicGameEngine/releases"><img align="left" src="https://www.flaticon.com/svg/static/icons/svg/2052/2052694.svg" height="18" vspace="2" hspace="2"><u>**Atomic Download**</u></a>
+<a href="https://github.com/joorjoor/AtomicGameEngine/releases"><img align="left" src="https://www.flaticon.com/svg/static/icons/svg/3892/3892808.svg" height="18" vspace="2" hspace="2"><u>**Atomic Download**</u></a>
 
 [**<img align="left" src="https://www.flaticon.com/svg/static/icons/svg/2052/2052715.svg" height="18" vspace="2" hspace="2">FAQ**](FAQ)
 
