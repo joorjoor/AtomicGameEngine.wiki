@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="352.19019mm"
+   height="71.2342mm"
+   viewBox="0 0 352.19019 71.2342"
+   version="1.1"
+   id="svg8"
+   inkscape:version="0.92pre2 15127"
+   sodipodi:docname="wikiHeaderTemplate.svg"
+   inkscape:export-filename="P:\projects\DreamcycleStudios\cookbook.png"
+   inkscape:export-xdpi="51.347248"
+   inkscape:export-ydpi="51.347248">
+  <defs
+     id="defs2">
+    <filter
+       inkscape:collect="always"
+       style="color-interpolation-filters:sRGB"
+       id="filter5879"
+       x="-0.4788"
+       width="1.9576"
+       y="-0.4788"
+       height="1.9576">
+      <feGaussianBlur
+         inkscape:collect="always"
+         stdDeviation="9.8807888"
+         id="feGaussianBlur5881" />
+    </filter>
+  </defs>
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="0.6753749"
+     inkscape:cx="890.68704"
+     inkscape:cy="132.68836"
+     inkscape:document-units="mm"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     inkscape:window-width="1920"
+     inkscape:window-height="1028"
+     inkscape:window-x="-8"
+     inkscape:window-y="22"
+     inkscape:window-maximized="1"
+     showguides="true"
+     inkscape:guide-bbox="true"
+     inkscape:snap-grids="false"
+     inkscape:snap-to-guides="false"
+     inkscape:snap-text-baseline="true"
+     inkscape:snap-others="false"
+     inkscape:object-nodes="false"
+     inkscape:snap-nodes="false"
+     fit-margin-top="0"
+     fit-margin-left="0"
+     fit-margin-right="0"
+     fit-margin-bottom="0" />
+  <metadata
+     id="metadata5">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+        <cc:license
+           rdf:resource="http://creativecommons.org/licenses/by/4.0/" />
+      </cc:Work>
+      <cc:License
+         rdf:about="http://creativecommons.org/licenses/by/4.0/">
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#Reproduction" />
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#Distribution" />
+        <cc:requires
+           rdf:resource="http://creativecommons.org/ns#Notice" />
+        <cc:requires
+           rdf:resource="http://creativecommons.org/ns#Attribution" />
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#DerivativeWorks" />
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(20.270144,-166.3345)">
+    <rect
+       style="opacity:1;fill:#999999;fill-opacity:1;stroke:#727272;stroke-width:2.52793217;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:fill markers stroke"
+       id="rect72"
+       width="349.80914"
+       height="68.767479"
+       x="-19.030664"
+       y="167.59846"
+       ry="0" />
+    <circle
+       style="opacity:0.742;fill:#3e7a95;fill-opacity:1;stroke:none;stroke-width:1.50493097;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:fill markers stroke;filter:url(#filter5879)"
+       id="path5126"
+       cx="282.13083"
+       cy="201.53978"
+       r="24.763882" />
+    <circle
+       style="opacity:1;fill:#222222;fill-opacity:1;stroke:none;stroke-width:1.50493097;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:fill markers stroke"
+       id="path5126-9"
+       cx="282.13083"
+       cy="201.53978"
+       r="24.763882" />
+    <g
+       id="g5124"
+       transform="matrix(1.967509,0,0,1.967509,510.99559,-102.71926)">
+      <circle
+         r="1.7039368"
+         cy="154.64175"
+         cx="-116.29938"
+         id="path5086"
+         style="opacity:1;fill:#ccf838;fill-opacity:1;stroke:none;stroke-width:0;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:fill markers stroke" />
+      <ellipse
+         ry="9.0429554"
+         rx="3.317729"
+         cy="154.64175"
+         cx="-116.27664"
+         id="path5088"
+         style="opacity:1;fill:none;fill-opacity:1;stroke:#ccf838;stroke-width:0.78941321;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:fill markers stroke" />
+      <ellipse
+         transform="rotate(60)"
+         ry="9.0429554"
+         rx="3.3177292"
+         cy="178.09811"
+         cx="75.739929"
+         id="path5088-8"
+         style="opacity:1;fill:none;fill-opacity:1;stroke:#ccf838;stroke-width:0.78941321;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:fill markers stroke" />
+      <ellipse
+         transform="rotate(120)"
+         ry="9.0429554"
+         rx="3.3177292"
+         cy="23.377661"
+         cx="192.06201"
+         id="path5088-5"
+         style="opacity:1;fill:none;fill-opacity:1;stroke:#ccf838;stroke-width:0.78941321;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:fill markers stroke" />
+    </g>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:21.36259079px;line-height:5.93405342px;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       x="59.877243"
+       y="192.58922"
+       id="text4603"><tspan
+         sodipodi:role="line"
+         id="tspan4601"
+         x="59.877243"
+         y="192.58922"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:21.36259079px;line-height:16.69534302px;font-family:'Fontaine Regular';-inkscape-font-specification:'Fontaine Regular, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:end;writing-mode:lr-tb;text-anchor:end;fill:#ffffff;stroke:none;stroke-width:0;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">THE</tspan><tspan
+         sodipodi:role="line"
+         x="59.877243"
+         y="209.28456"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:21.36259079px;line-height:16.69534302px;font-family:'Fontaine Regular';-inkscape-font-specification:'Fontaine Regular, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:end;writing-mode:lr-tb;text-anchor:end;fill:#cccccc;stroke:none;stroke-width:0;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="tspan4605">ATOMIC</tspan><tspan
+         sodipodi:role="line"
+         x="59.877239"
+         y="225.9799"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:21.36259079px;line-height:16.69534302px;font-family:'Fontaine Regular';-inkscape-font-specification:'Fontaine Regular, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:end;writing-mode:lr-tb;text-anchor:end;fill:#ffffff;stroke:none;stroke-width:0;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="tspan4607">GAME ENGINE</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:70.58110046px;line-height:19.60586166px;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#e1e1e1;fill-opacity:1;stroke:none;stroke-width:0.78423446px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       x="72.084839"
+       y="226.1794"
+       id="text4611"><tspan
+         sodipodi:role="line"
+         id="tspan4609"
+         x="72.084839"
+         y="226.1794"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:70.58110046px;font-family:'Fontaine Regular';-inkscape-font-specification:'Fontaine Regular, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;fill:#e1e1e1;fill-opacity:1;stroke-width:0.78423446px">TEMPLATE</tspan></text>
+    <rect
+       style="opacity:1;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:fill markers stroke"
+       id="rect5007"
+       width="2.271914"
+       height="56.797905"
+       x="64.554443"
+       y="173.55266"
+       ry="1.4273292" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer2"
+     inkscape:label="glow" />
+</svg>

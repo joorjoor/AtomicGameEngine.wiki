@@ -1,0 +1,1 @@
+<img align="left" src="https://atomicwiki.us/atomicwiki_imgs/atomicLogo.png" height="22">[Home](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki) | Copyright (c) 2014 - 2017 THUNDERBEAST GAMES LLC
