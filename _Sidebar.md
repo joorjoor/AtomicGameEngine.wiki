@@ -6,7 +6,7 @@
 
 [**Atomic Cookbook**](Atomic-Cookbook)
 
-[**FAQ**](Atomic-FAQ)
+[**FAQ**](FAQ)
 
 ---
 
