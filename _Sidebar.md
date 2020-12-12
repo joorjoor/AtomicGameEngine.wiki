@@ -1,24 +1,23 @@
-<a href="https://github.com/joorjoor/AtomicGameEngine/wiki"><img align="left" src="http://www.clker.com/cliparts/b/4/5/9/12236111601800075995dynnamitt_home.svg.thumb.png" height="18" vspace="2" hspace="2"><u>**Home**</u></a>
+### Index
+<a href="https://github.com/joorjoor/AtomicGameEngine/wiki"><img align="left" src="https://www.flaticon.com/svg/static/icons/svg/2052/2052620.svg" height="18" vspace="2" hspace="2"><u>**Home**</u></a>
 
-[**Getting Started**](Getting-Started)
+[**<img align="left" src="https://www.flaticon.com/svg/static/icons/svg/2052/2052723.svg" height="18" vspace="2" hspace="2">Getting Started**](Getting-Started)
 
-[**Atomic Developers**](Atomic-Developers)
+[**<img align="left" src="https://www.flaticon.com/svg/static/icons/svg/2052/2052668.svg" height="18" vspace="2" hspace="2">Atomic Developers**](Atomic-Developers)
 
-[**Atomic Cookbook**](Atomic-Cookbook)
+[**<img align="left" src="https://www.flaticon.com/svg/static/icons/svg/2052/2052700.svg" height="18" vspace="2" hspace="2">Atomic Cookbook**](Atomic-Cookbook)
 
-[**FAQ**](FAQ)
-
----
+[**<img align="left" src="https://www.flaticon.com/svg/static/icons/svg/2052/2052715.svg" height="18" vspace="2" hspace="2">FAQ**](FAQ)
 
 ### Getting Help
 
-[**Issues page**](https://github.com/joorjoor/AtomicGameEngine/issues)
+[**<img align="left" src="https://www.flaticon.com/svg/static/icons/svg/2052/2052739.svg" height="18" vspace="2" hspace="2">Issues page**](https://github.com/joorjoor/AtomicGameEngine/issues)
 
-[**Atomic chat in Discord**](https://discord.gg/rx9FDke5BP)
+[**<img align="left" src="https://www.flaticon.com/svg/static/icons/svg/2052/2052739.svg" height="18" vspace="2" hspace="2">Atomic chat in Discord**](https://discord.gg/rx9FDke5BP)
 
 ### History
 
-[**_Founder of Atomic and his сontributors_**](Atomic-Founder)
+[**<img align="left" src="https://www.flaticon.com/svg/static/icons/svg/2052/2052716.svg" height="18" vspace="2" hspace="2">Founder of Atomic and his сontributors**](Atomic-Founder)
 
 ---
 
