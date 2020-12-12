@@ -1,1 +1,1 @@
-<img align="left" src="https://atomicwiki.us/atomicwiki_imgs/atomicLogo.png" height="22">[Home](https://github.com/joorjoor/AtomicGameEngine/wiki) | Copyright (c) 2020
+<img align="left" src="https://www.flaticon.com/svg/static/icons/svg/1230/1230483.svg" height="22">[Home](https://github.com/joorjoor/AtomicGameEngine/wiki) | Copyright (c) 2020-2021
