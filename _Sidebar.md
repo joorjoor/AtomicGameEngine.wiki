@@ -1,4 +1,4 @@
-<a href="https://github.com/AtomicGameEngine/AtomicGameEngine/wiki"><img align="left" src="http://www.clker.com/cliparts/b/4/5/9/12236111601800075995dynnamitt_home.svg.thumb.png" height="18" vspace="2" hspace="2"><u>**Home**</u></a>
+<a href="https://github.com/joorjoor/AtomicGameEngine/wiki"><img align="left" src="http://www.clker.com/cliparts/b/4/5/9/12236111601800075995dynnamitt_home.svg.thumb.png" height="18" vspace="2" hspace="2"><u>**Home**</u></a>
 
 [**Getting Started**](Getting-Started)
 
@@ -6,7 +6,7 @@
 
 [**Atomic Cookbook**](Atomic-Cookbook)
 
-[**FAQ**](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/FAQ)
+[**FAQ**](Atomic-FAQ)
 
 ---
 
@@ -14,7 +14,7 @@
 
 [**Atomic Support Forum**](https://discourse.atomicgameengine.com/)
 
-[**Atomic Chat**](https://gitter.im/AtomicGameEngine/AtomicGameEngine)
+[**Atomic Chat**](https://gitter.im/joorjoor/AtomicGameEngine)
 
 #### How to Help
 
