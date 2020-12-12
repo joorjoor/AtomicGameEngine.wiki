@@ -16,13 +16,6 @@ Atomic Editor releases are scheduled as rolling [milestones.](https://github.com
 
 The Atomic Editor integrates with [Visual Studio](https://www.visualstudio.com/vs/community/), [Visual Studio for Mac](https://www.visualstudio.com/vs/visual-studio-mac/), and [MonoDevelop](Detailed-instructions-for-building-on-Linux) to provide a first class editing, debugging, and deployment experience on desktop and mobile platforms.  Install the IDE for your platform to enable C# scripting support.
 
-#### License Agreement & Registration
-<img align="right" src="images/repo/setting-up-atomic/atomicregister.gif">
-
-On the initial run, the editor will confirm licensing terms and provide registration for a new Atomic Community ID or to enter an existing one.
-
-During registration you can optionally sign up for updates and anonymous editor usage metrics. Registration is a spam free zone with no information being shared and only notification of significant updates.
-
 #### Getting Started
 
 Please see these [getting started](Getting-Started) topics to become familiar with the basics of the Atomic Editor.
