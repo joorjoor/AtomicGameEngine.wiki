@@ -44,4 +44,4 @@ There are three main fields you need to take care of: <br/><br/>
 
 ## Conclusion
 You should be able to see a thumbnail from the animation inside Atomic's 3D viewport. When running the application, the [result](https://github.com/joorjoor/AtomicGameEngine/wiki/2D-Animations-with-Spriter-Pro#2d-animations-with-spriter-pro) should be displayed.
-<img src="images/repo/Getting_Started/2d-animations-with-spriter-pro/conclusion.png" align="left" width="177">
+<img src="images/repo/Getting_Started/2d-animations-with-spriter-pro/conclusion.png" align="right" width="177">
