@@ -18,7 +18,7 @@
 
 #### How to Help
 
-[**Help make Atomic Better**](How-to-help-make-Atomic-better)
+[**Founder of Atomic and his assistants*](Atomic-Founder)
 
 ---
 
