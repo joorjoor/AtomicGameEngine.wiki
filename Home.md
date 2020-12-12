@@ -9,7 +9,6 @@ Title             | Description                       |
 [**Atomic Developers**](Atomic-Developers) | Information for developers working on the Atomic Game Engine|
 [**Atomic Cookbook**](Atomic-Cookbook) | Recipes for getting things done with Atomic |
 [**Atomic FAQ**](FAQ) | Have questions? Check to see if your question has been answered already |
-[**Contributing to the Wiki**](Contributing-to-the-Wiki) | Instructions for contributing to the Wiki |
 [**Full Topic Index**](Atomic-Wiki-Index) | A categorized list of topics within the Wiki |
 ### Additional Resources
 
