@@ -9,7 +9,7 @@
 
 > If you are working on Atomic itself or need to debug an Atomic project with an IDE such as Visual Studio, XCode, QtCreator, please see [this article](How-to-set-up-a-Debug-Development-Build)  <sup>Advanced</sup>
 
-> **Please note:** Building from source code is intended for users who want to use/test new features or customize the C++ source code.  For most users, we recommend the **binary releases** available for [download](http://atomicgameengine.com/#download-the-atomic-editor) on the official Atomic Game Engine website.
+> **Please note:** Building from source code is intended for users who want to use/test new features or customize the C++ source code.  For most users, we recommend the **binary releases** available for [download](https://github.com/joorjoor/AtomicGameEngine/releases) on the official Atomic Game Engine website.
 
 ---
 
