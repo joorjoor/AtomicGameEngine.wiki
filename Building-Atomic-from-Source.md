@@ -104,8 +104,9 @@ The following build flags are supported by the ```Build_AtomicEditor(.sh/.bat)``
 | `--noexamples`    | Don't include examples with editor                      |
 | `--task=name`     | Build the specified task (for development)              |
 | `--package`          | Packages the editor to Artifacts/Dist                   |
-| `--vs2015`          | Select Visual Studio 2015 (if both VS2015/VS2017 are installed) |
-| `--vs2017`          | Select Visual Studio 2017 (if both VS2015/VS2017 are installed) |
+| `--vs2015`          | Select Visual Studio 2015 (if both VS2015/VS2017/VS2019 are installed) |
+| `--vs2017`          | Select Visual Studio 2017 (if both VS2015/VS2017/VS2019 are installed) |
+| `--vs2019`          | Select Visual Studio 2019 (if both VS2015/VS2017/VS2019 are installed) |
 
 > The `--nonet` flag will automatically be applied if Visual Studio or mono isn't installed on the system
 
