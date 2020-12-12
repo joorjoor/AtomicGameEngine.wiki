@@ -10,13 +10,13 @@
 
 ---
 
-#### Getting Help
+### Getting Help
 
 [**Issues page**](https://github.com/joorjoor/AtomicGameEngine/issues)
 
 [**Atomic chat in Discord**](https://discord.gg/rx9FDke5BP)
 
-#### History
+### History
 
 [**_Founder of Atomic and his сontributors_**](Atomic-Founder)
 
