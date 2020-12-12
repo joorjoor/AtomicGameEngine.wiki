@@ -3,13 +3,14 @@
 
 Title             | Description                       |
 ------------------| --------------------------------- |
-[**Setting up the Atomic Editor**](Setting-up-the-Atomic-Editor) | How to setup the Atomic Editor for your platform |
+[**Download and Settings up the Atomic Editor**](Setting-up-the-Atomic-Editor) | How to setup the Atomic Editor for your platform |
 [**Getting Started**](Getting-Started) | A list of pages geared towards new Atomic users |
-[**Building Atomic from Source**](Building-Atomic-from-Source)| Instructions on building the Atomic from source, anyone can do it! |
 [**Atomic Developers**](Atomic-Developers) | Information for developers working on the Atomic Game Engine|
 [**Atomic Cookbook**](Atomic-Cookbook) | Recipes for getting things done with Atomic |
 [**Atomic FAQ**](FAQ) | Have questions? Check to see if your question has been answered already |
 [**Full Topic Index**](Atomic-Wiki-Index) | A categorized list of topics within the Wiki |
+[**Building Atomic from Source**](Building-Atomic-from-Source)| Instructions on building the Atomic from source, anyone can do it! |
+
 ### Additional Resources
 
 #### Community
