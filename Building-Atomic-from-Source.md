@@ -16,16 +16,16 @@
 #### Windows
 <img align="left" src="https://raw.githubusercontent.com/wiki/AtomicGameEngine/AtomicGameEngine/images/repo/setting-up-atomic/building-atomic-the-quick-and-easy-way/windowsIcon.png" height="40" hspace="8" vspace="0">
 
-1) Make sure to have Visual Studio 2015 or 2017 installed **with the C++ compiler toolchain** and have CMake on your PATH.
+1) Make sure to have Visual Studio 2015 or 2017 or 2019 installed **with the C++ compiler toolchain** and have CMake on your PATH.
 2) Clone the AtomicGameEngine repository recursively:
 ```
-git clone --recursive https://github.com/AtomicGameEngine/AtomicGameEngine
+git clone --recursive https://github.com/joorjoor/AtomicGameEngine
 ```
 3) Double click **Build_AtomicEditor.bat** in the root folder or use
 ```
 Build_AtomicEditor.bat
 ```
-If you have both VS2015 and VS2017 installed, use the ```--vs2017``` flag to select VS2017.
+If you have both VS2015, VS2017, VS2019 installed, use the ```--vs2017``` flag to select VS2017 or use the ```--vs2019``` flag to select VS2019.
 
 4) Your build of the Atomic Editor will be built in Artifacts/AtomicEditor.
 
