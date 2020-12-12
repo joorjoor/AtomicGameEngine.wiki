@@ -8,7 +8,7 @@ Atomic Editor binary releases are managed by THUNDERBEAST GAMES LLC for the Wind
 
 ### Download
 
-Download and install the latest Atomic Editor release for your platform at: [http://atomicgameengine.com/#download-the-atomic-editor](http://atomicgameengine.com/#download-the-atomic-editor)
+Download and install the latest Atomic Editor release for your platform at: [https://github.com/joorjoor/AtomicGameEngine/releases](http://atomicgameengine.com/#download-the-atomic-editor)
 
 Atomic Editor releases are scheduled as rolling [milestones.](https://github.com/AtomicGameEngine/AtomicGameEngine/milestones)  If you are interested in contributing code, art, documentation, examples, or anything else, awesome 👍 , please see: [How to help make Atomic better.](How-to-help-make-Atomic-better)
 
