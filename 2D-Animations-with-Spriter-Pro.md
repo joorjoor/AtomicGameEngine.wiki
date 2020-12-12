@@ -41,6 +41,8 @@ There are three main fields you need to take care of: <br/><br/>
 *Animation Set*: When clicking on the three dots, Atomic will present you with all files inside your project with the Spriter Pro project extension *(.scml)*. Choose the desired project file. <br/><br/>
 *Animation*: Whatever animation you want to be played. In this case, the animation I want to play is named `Default`. <br/><br/>
 <div><img src="images/repo/Getting_Started/2d-animations-with-spriter-pro/modifyValues.png" vspace=30"></div>
+
 ## Conclusion
 <img src="images/repo/Getting_Started/2d-animations-with-spriter-pro/conclusion.png" align="left" width="177">
-You should be able to see a thumbnail from the animation inside Atomic's 3D viewport. When running the application, the [result]https://github.com/joorjoor/AtomicGameEngine/wiki/2D-Animations-with-Spriter-Pro#2d-animations-with-spriter-pro) should be displayed.
+
+You should be able to see a thumbnail from the animation inside Atomic's 3D viewport. When running the application, the [result](https://github.com/joorjoor/AtomicGameEngine/wiki/2D-Animations-with-Spriter-Pro#2d-animations-with-spriter-pro) should be displayed.
