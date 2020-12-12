@@ -23,6 +23,3 @@ Please see these [getting started](Getting-Started) topics to become familiar wi
 #### Getting Help
 
 The Atomic Community is comprised of veteran professionals and those just starting out.  If you're stuck, check the community site and chat, chances are someone has had a similar issue or will be able to help out.
-
-<a href="https://discourse.atomicgameengine.com/" target="_blank">![](http://atomicgameengine.com/images/community/CommunitySupportPortal.png)</a>
-<a href="https://gitter.im/AtomicGameEngine/AtomicGameEngine/" target="_blank">![](http://atomicgameengine.com/images/community/Community_Chat.png)</a>
