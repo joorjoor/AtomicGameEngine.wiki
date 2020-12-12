@@ -23,8 +23,7 @@
 ---
 
 <div align="center">
-<a href="https://discourse.atomicgameengine.com/"><img src="https://avatars1.githubusercontent.com/u/3220138?v=3&s=400" height="20" hspace="5" align="center"></a>
-<a href="https://www.facebook.com/groups/AtomicGameEngine"><img src="http://image.flaticon.com/icons/svg/187/187189.svg" height="20" hspace="5" align="center"></a>
-<a href="https://twitter.com/atomicgengine"><img src="http://image.flaticon.com/icons/svg/187/187187.svg" height="20" align="center" vspace="5" hspace="3"></a>
+<a href="https://patreon.com/AtomicGameEngine"><img src="https://www.flaticon.com/svg/static/icons/svg/2111/2111548.svg" height="20" hspace="5" align="center"></a>
+<a href="https://discord.gg/rx9FDke5BP"><img src="https://www.flaticon.com/svg/static/icons/svg/906/906361.svg" height="20" hspace="5" align="center"></a>
 </div>
 </br></br>
