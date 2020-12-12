@@ -21,7 +21,7 @@ If you're primarily interested in trying out or testing the latest features, ple
 Before we can build the engine, we need to clone the repository recursively. To do this, you must have `git` installed.  To clone the repository, use this command:
  
 ```
-git clone --recursive https://github.com/AtomicGameEngine/AtomicGameEngine
+git clone --recursive https://github.com/joorjoor/AtomicGameEngine
 ```
 ## Setting up a development build with Visual Studio
 
