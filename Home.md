@@ -10,7 +10,6 @@ Title             | Description                       |
 [**Atomic Cookbook**](Atomic-Cookbook) | Recipes for getting things done with Atomic |
 [**Atomic FAQ**](FAQ) | Have questions? Check to see if your question has been answered already |
 [**Contributing to the Wiki**](Contributing-to-the-Wiki) | Instructions for contributing to the Wiki |
-[**How to help make Atomic better**](How-to-help-make-Atomic-better) | Information on contributing code, art, documentation, examples, or anything else |
 [**Full Topic Index**](Atomic-Wiki-Index) | A categorized list of topics within the Wiki |
 ### Additional Resources
 
