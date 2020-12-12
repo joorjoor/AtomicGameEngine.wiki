@@ -18,7 +18,7 @@
 
 #### How to Help
 
-[**Founder of Atomic and his assistants**](Atomic-Founder)
+[**Founder of Atomic and his сontributors**](Atomic-Founder)
 
 ---
 
