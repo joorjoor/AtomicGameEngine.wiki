@@ -4,7 +4,7 @@ Back to [Getting Started](Getting-Started)
 
 ### Introduction
 
-Atomic Editor binary releases are managed by THUNDERBEAST GAMES LLC for the Windows, macOS, Android, iOS, and WebGL platforms.  Linux currently requires [compiling from source](Building-Atomic-from-Source), however we will provide binaries in the future.  
+Atomic Editor binary releases are managed by joorjoor for the Windows, macOS, Android, iOS, and WebGL platforms.  Linux currently requires [compiling from source](Building-Atomic-from-Source), however we will provide binaries in the future.  
 
 ### Download
 
