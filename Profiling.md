@@ -87,6 +87,27 @@ void SomeMethod()
 
 In C# every block started with `Profiler.BeginBlock()` must be terminated with `Profiler.EndBlock()`, otherwise application will crash.
 
+
+### JS
+
+```JS
+function Start()
+{
+    var profiler = new Atomic.Profiler;
+    profiler.startListen();
+}
+
+void SomeMethod()
+{
+    profiler.BeginBlock("OtherBlock");
+    // Code named "OtherBlock".
+    profiler.EndBlock();
+}
+```
+
+In JS every block started with `profiler.BeginBlock()` must be terminated with `profiler.EndBlock()`, otherwise application will crash.
+
+
 ## Memory Metrics
 
 Atomic has robust object tracking to help catch object leaks and related memory issues. The Metrics subsystem also tracks whether native, C#, or JavaScript/TypeScript code instantiated objects.  Metrics tracking is selected in the Atomic Editor Tools menu in the Profiler submenu.
