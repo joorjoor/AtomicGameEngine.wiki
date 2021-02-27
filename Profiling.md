@@ -97,7 +97,7 @@ function Start()
     profiler.startListen();
 }
 
-void SomeMethod()
+function SomeMethod()
 {
     profiler.BeginBlock("OtherBlock");
     // Code named "OtherBlock".
